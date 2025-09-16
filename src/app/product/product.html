@@ -1,0 +1,17 @@
+<div class="product-section">
+  <div class="search-bar">
+    <input
+      type="text"
+      placeholder="Search products..."
+      [value]="searchTerm()"
+      (input)="searchTerm.set($any($event.target).value)"
+    />
+  </div>
+
+  <ul class="product-list">
+    <li *ngFor="let product of filteredProducts()" class="product-card">
+      <strong>{{ product.name }}</strong> – ₱{{ product.price }}<br />
+      <small>{{ product.location }} | {{ product.details }}</small>
+    </li>
+  </ul>
+</div>

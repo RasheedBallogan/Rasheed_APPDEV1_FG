@@ -1,0 +1,72 @@
+.product-section {
+  height: calc(100vh - 56px);
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  font-family: 'Century Gothic', Arial, sans-serif;
+  color: #fff;
+  overflow-y: auto;
+  position: relative;
+}
+
+/* Search Bar */
+.search-bar input {
+  padding: 0.6rem 1rem;
+  width: 100%;
+  max-width: 500px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.search-bar input::placeholder {
+  color: #ccc;
+}
+
+/* Product List */
+.product-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Product Card */
+.product-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1s ease-in-out;
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.02);
+}
+
+.product-card strong {
+  font-size: 1.3rem;
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.product-card small {
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
